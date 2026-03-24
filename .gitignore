@@ -1,5 +1,5 @@
-gitingest_mcp/__pycache__/stdio_server.cpython-314.pyc
+__pycache__/
+*.pyc
+.venv/
 .DS_Store
-.claude/settings.local.json
-gitingest_mcp/__pycache__/__init__.cpython-314.pyc
-gitingest_mcp/__pycache__/server.cpython-314.pyc
+.claude/
