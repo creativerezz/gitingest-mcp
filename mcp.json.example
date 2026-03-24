@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "gitingest": {
+      "command": "${workspaceFolder}/gitingest-mcp/.venv/bin/python",
+      "args": ["-m", "gitingest_mcp.server"],
+      "env": {
+        "GITHUB_TOKEN": "${GITHUB_TOKEN}"
+      }
+    }
+  }
+}
